@@ -1,84 +1,18 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-08",
   "status": "pass",
-  "checked_at": "2026-12-01T18:17:56:z",
+  "checked_at": "2026-12-07T18:20:00+09:00",
   "auditor": "Codex（本文だけで翌日分ビッグイシュー6問を自力解答）",
-  "avgScore": 5,
+  "avgScore": 4.67,
   "total": 6,
   "rewritten": 0,
   "items": [
-    {
-      "passage": "20261202_wip_young_prudes",
-      "q": 1,
-      "type": "Take-away",
-      "stem": "Take-away: 記事が示す、若者の性規範の変化は何か",
-      "ans": 0,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "若者の性行為と結婚への関心の変化を、他の選択肢と明確に区別できる。"
-    },
-    {
-      "passage": "20261202_wip_young_prudes",
-      "q": 2,
-      "type": "Strong evidence",
-      "stem": "Strong evidence: 記事が重視する変化の手がかりは何か",
-      "ans": 1,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "男女比を手がかりにする記事の中心的な仮説を一意に選べる。"
-    },
-    {
-      "passage": "20261202_wip_young_prudes",
-      "q": 3,
-      "type": "Scenario",
-      "stem": "Scenario: 若者の交際を地域別に考えるとき何を見るか",
-      "ans": 2,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "地域別の交際を考える材料として、人口の男女比を本文から適用できる。"
-    },
-    {
-      "passage": "20261202_the_diff_bagehot_equities",
-      "q": 1,
-      "type": "Take-away",
-      "stem": "Take-away: バジョットが危機時に重視した中央銀行の役割は何か",
-      "ans": 1,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "危機時に資金を貸し出して余力を示す考えが、他の選択肢と明確に分かれる。"
-    },
-    {
-      "passage": "20261202_the_diff_bagehot_equities",
-      "q": 2,
-      "type": "Strong evidence",
-      "stem": "Strong evidence: 細かい規則だけでは足りない理由は何か",
-      "ans": 2,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "厳しい規則が抜け道を生むという理由を、本文の根拠から一意に選べる。"
-    },
-    {
-      "passage": "20261202_the_diff_bagehot_equities",
-      "q": 3,
-      "type": "Scenario",
-      "stem": "Scenario: 株価の急落を政策が無視しにくい理由は何か",
-      "ans": 0,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "株式市場が成長や雇用の期待を映すため政策対象になる筋道を適用できる。"
-    }
+    {"passage": "20261208_wip_pop_culture_safetyism", "q": 1, "type": "Take-away", "stem": "Take-away: 旧作への集中が生む問題は何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "利益が縮むと新しい作り手へ投資しにくくなり、本文の中心論点を一意に選べる。"},
+    {"passage": "20261208_wip_pop_culture_safetyism", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 音楽ストリーミングで旧作が占める割合はどう変わったか", "ans": 2, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "2019年の63%から現在の76%という本文の具体的な数字を明確に確認できる。"},
+    {"passage": "20261208_wip_pop_culture_safetyism", "q": 3, "type": "Scenario", "stem": "Scenario: 新作を長く育てる文化に必要な判断はどれか", "ans": 1, "readable": 4, "unique": 5, "concrete": 4, "score": 4, "note": "本文の投資構造を文化の育成へ適用する問いで、選択肢は一意に決まる。"},
+    {"passage": "20261208_diff_ipo_average", "q": 1, "type": "Take-away", "stem": "Take-away: 大型IPOを評価するとき中心になる視点は何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "IPOの看板より上場前の情報差を見るという本文の論旨を明確に選べる。"},
+    {"passage": "20261208_diff_ipo_average", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 売上1億ドル以上のIPOの平均収益は何と近かったか", "ans": 0, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "似た規模と株価純資産倍率の会社という比較対象が本文に明示されている。"},
+    {"passage": "20261208_diff_ipo_average", "q": 3, "type": "Scenario", "stem": "Scenario: 小さな会社のIPOを比べるとき確認する点はどれか", "ans": 0, "readable": 4, "unique": 5, "concrete": 4, "score": 4, "note": "小さな会社では上場前の取引や注目の蓄積が差になるという含意を適用できる。"}
   ],
   "rubric": {
     "readable": "一読で意味が取れるか",
