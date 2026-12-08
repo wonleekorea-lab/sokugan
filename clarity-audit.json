@@ -1,18 +1,84 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "status": "pass",
-  "checked_at": "2026-12-07T18:20:00+09:00",
+  "checked_at": "2026-12-08T18:03:00+09:00",
   "auditor": "Codex（本文だけで翌日分ビッグイシュー6問を自力解答）",
-  "avgScore": 4.67,
+  "avgScore": 4.83,
   "total": 6,
   "rewritten": 0,
   "items": [
-    {"passage": "20261208_wip_pop_culture_safetyism", "q": 1, "type": "Take-away", "stem": "Take-away: 旧作への集中が生む問題は何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "利益が縮むと新しい作り手へ投資しにくくなり、本文の中心論点を一意に選べる。"},
-    {"passage": "20261208_wip_pop_culture_safetyism", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 音楽ストリーミングで旧作が占める割合はどう変わったか", "ans": 2, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "2019年の63%から現在の76%という本文の具体的な数字を明確に確認できる。"},
-    {"passage": "20261208_wip_pop_culture_safetyism", "q": 3, "type": "Scenario", "stem": "Scenario: 新作を長く育てる文化に必要な判断はどれか", "ans": 1, "readable": 4, "unique": 5, "concrete": 4, "score": 4, "note": "本文の投資構造を文化の育成へ適用する問いで、選択肢は一意に決まる。"},
-    {"passage": "20261208_diff_ipo_average", "q": 1, "type": "Take-away", "stem": "Take-away: 大型IPOを評価するとき中心になる視点は何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "IPOの看板より上場前の情報差を見るという本文の論旨を明確に選べる。"},
-    {"passage": "20261208_diff_ipo_average", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 売上1億ドル以上のIPOの平均収益は何と近かったか", "ans": 0, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "似た規模と株価純資産倍率の会社という比較対象が本文に明示されている。"},
-    {"passage": "20261208_diff_ipo_average", "q": 3, "type": "Scenario", "stem": "Scenario: 小さな会社のIPOを比べるとき確認する点はどれか", "ans": 0, "readable": 4, "unique": 5, "concrete": 4, "score": 4, "note": "小さな会社では上場前の取引や注目の蓄積が差になるという含意を適用できる。"}
+    {
+      "passage": "20261209_wip_smallpox_ring_vaccination",
+      "q": 1,
+      "type": "Take-away",
+      "stem": "Take-away: 天然痘の根絶を進めた設計はどれか",
+      "ans": 0,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "感染者の周囲へ接種を絞る輪状接種が中心だったと本文に明示され、正解を一意に選べる。"
+    },
+    {
+      "passage": "20261209_wip_smallpox_ring_vaccination",
+      "q": 2,
+      "type": "Strong evidence",
+      "stem": "Strong evidence: 東ナイジェリアで流行を封じた期間はどれか",
+      "ans": 1,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "住民の10%未満への接種で5か月という具体的な数字を本文からそのまま確認できる。"
+    },
+    {
+      "passage": "20261209_wip_smallpox_ring_vaccination",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: 大規模な課題を現場で進める指標はどれか",
+      "ans": 2,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "発生を見つけ封じる速さを測るというインドの例が、適用問題の根拠になっている。"
+    },
+    {
+      "passage": "20261209_diff_small_growing_market",
+      "q": 1,
+      "type": "Take-away",
+      "stem": "Take-away: 小さく始まる市場の利点は何か",
+      "ans": 1,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "投資を抑えながら少ない顧客への学習を重ねるという本文の中心論点を一意に選べる。"
+    },
+    {
+      "passage": "20261209_diff_small_growing_market",
+      "q": 2,
+      "type": "Strong evidence",
+      "stem": "Strong evidence: 動画配信の転換点として示された数字はどれか",
+      "ans": 2,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "ブロードバンド普及率が50%に届いた2007年ごろという明示情報を確認できる。"
+    },
+    {
+      "passage": "20261209_diff_small_growing_market",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: 新規事業の成長を見極める視点はどれか",
+      "ans": 0,
+      "readable": 4,
+      "unique": 5,
+      "concrete": 4,
+      "score": 4,
+      "note": "市場の拡大速度と学習の進み方を見るという含意を、本文の自動車と動画配信の例から適用できる。"
+    }
   ],
   "rubric": {
     "readable": "一読で意味が取れるか",
