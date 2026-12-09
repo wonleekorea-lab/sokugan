@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "pass",
-  "checked_at": "2026-12-08T18:03:00+09:00",
+  "checked_at": "2026-12-09T18:11:31+09:00",
   "auditor": "Codex（本文だけで翌日分ビッグイシュー6問を自力解答）",
-  "avgScore": 4.83,
+  "avgScore": 5,
   "total": 6,
   "rewritten": 0,
   "items": [
     {
-      "passage": "20261209_wip_smallpox_ring_vaccination",
+      "passage": "20261210_cp_antibiotics_economics",
       "q": 1,
       "type": "Take-away",
-      "stem": "Take-away: 天然痘の根絶を進めた設計はどれか",
+      "stem": "Take-away: 大手製薬会社が抗菌薬から離れた構造はどれか",
       "ans": 0,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "感染者の周囲へ接種を絞る輪状接種が中心だったと本文に明示され、正解を一意に選べる。"
+      "note": "科学的な発見の難しさ、弱い売上、臨床試験の負担が本文の第2段落と第3段落に対応し、正解が一意に決まる。"
     },
     {
-      "passage": "20261209_wip_smallpox_ring_vaccination",
+      "passage": "20261210_cp_antibiotics_economics",
       "q": 2,
       "type": "Strong evidence",
-      "stem": "Strong evidence: 東ナイジェリアで流行を封じた期間はどれか",
+      "stem": "Strong evidence: アカオーゲンの抗菌薬開発で起きた結果はどれか",
       "ans": 1,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "住民の10%未満への接種で5か月という具体的な数字を本文からそのまま確認できる。"
+      "note": "15年、3億ドル、初年度売上80万ドル、破産という具体的な根拠を本文から確認できる。"
     },
     {
-      "passage": "20261209_wip_smallpox_ring_vaccination",
+      "passage": "20261210_cp_antibiotics_economics",
       "q": 3,
       "type": "Scenario",
-      "stem": "Scenario: 大規模な課題を現場で進める指標はどれか",
-      "ans": 2,
+      "stem": "Scenario: 病院が新しい抗菌薬を温存すると起きることは何か",
+      "ans": 0,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "発生を見つけ封じる速さを測るというインドの例が、適用問題の根拠になっている。"
+      "note": "耐性を遅らせるため温存するという本文の説明から、販売量と投資回収への影響を一意に推論できる。"
     },
     {
-      "passage": "20261209_diff_small_growing_market",
+      "passage": "20261210_volts_data_center_trust",
       "q": 1,
       "type": "Take-away",
-      "stem": "Take-away: 小さく始まる市場の利点は何か",
-      "ans": 1,
+      "stem": "Take-away: 開発者が地域の信頼を得る姿勢はどれか",
+      "ans": 0,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "投資を抑えながら少ない顧客への学習を重ねるという本文の中心論点を一意に選べる。"
+      "note": "テナントのトラック問題も開発者が窓口として引き受けた本文の事例から、責任の姿勢を一意に選べる。"
     },
     {
-      "passage": "20261209_diff_small_growing_market",
+      "passage": "20261210_volts_data_center_trust",
       "q": 2,
       "type": "Strong evidence",
-      "stem": "Strong evidence: 動画配信の転換点として示された数字はどれか",
+      "stem": "Strong evidence: Rowanが建物の埋め込み炭素を減らした割合はどれか",
       "ans": 2,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "ブロードバンド普及率が50%に届いた2007年ごろという明示情報を確認できる。"
+      "note": "2021年の基準より23%減らしたという明示的な数字を本文から確認できる。"
     },
     {
-      "passage": "20261209_diff_small_growing_market",
+      "passage": "20261210_volts_data_center_trust",
       "q": 3,
       "type": "Scenario",
-      "stem": "Scenario: 新規事業の成長を見極める視点はどれか",
+      "stem": "Scenario: 地域ごとにデータセンターの条件が違うとき必要な対応は何か",
       "ans": 0,
-      "readable": 4,
+      "readable": 5,
       "unique": 5,
-      "concrete": 4,
-      "score": 4,
-      "note": "市場の拡大速度と学習の進み方を見るという含意を、本文の自動車と動画配信の例から適用できる。"
+      "concrete": 5,
+      "score": 5,
+      "note": "水道と電力網の地域差を踏まえ、責任とルールを先に示すという本文の含意を適用できる。"
     }
   ],
   "rubric": {
