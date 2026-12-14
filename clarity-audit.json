@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "status": "pass",
-  "checked_at": "2026-12-10T18:14:19+09:00",
+  "checked_at": "2026-12-14T18:20:00+09:00",
   "auditor": "Codex（本文だけで翌日分ビッグイシュー6問を自力解答）",
   "avgScore": 5,
   "total": 6,
   "rewritten": 0,
   "items": [
-    {"passage": "20261211_wip_supermarket", "q": 1, "type": "Take-away", "stem": "Take-away: 初期のセルフサービスが客へ移した仕事はどれか", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "マーケテリアで客が商品を選び、かごで集め、会計へ運んだ本文の手順から正解が一意に決まる。"},
-    {"passage": "20261211_wip_supermarket", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: セルフサービスと全国ブランドが相性よく広がった理由は何か", "ans": 0, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "値札と標準包装によって客が質問せず商品を選べたという因果を本文から確認できる。"},
-    {"passage": "20261211_wip_supermarket", "q": 3, "type": "Scenario", "stem": "Scenario: 接客を減らした仕組みが生んだ意外な効果はどれか", "ans": 2, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "店員の判断で客の順番や扱いが変わる場面を減らしたという含意を本文から適用できる。"},
-    {"passage": "20261211_canary_geothermal_utah", "q": 1, "type": "Take-away", "stem": "Take-away: 地熱発電を広げるときの中心的な難しさは何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "水の損失や地震を含む地下の不確実さが、発電所の規模拡大を難しくするという本文の論旨に対応する。"},
-    {"passage": "20261211_canary_geothermal_utah", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 地熱井の試験で確認された問題はどれか", "ans": 0, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "循環させた水の10%以上が戻らなかったという明示的な数字を本文から確認できる。"},
-    {"passage": "20261211_canary_geothermal_utah", "q": 3, "type": "Scenario", "stem": "Scenario: 地熱を大規模な電源にする条件はどれか", "ans": 2, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "運転データで費用を下げ、地域の水と地震への信頼を積むという本文の含意を一意に適用できる。"}
+    {"passage": "20261215_wip_macron_carbon_price", "q": 1, "type": "Take-away", "stem": "Take-away: フランスの炭素税政策が途中で変わった理由は何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "増税後の抗議と72%の賛成を根拠に、政府が追加引き上げを凍結したと一意に読める。"},
+    {"passage": "20261215_wip_macron_carbon_price", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 税から規制へ移った政策の特徴はどれか", "ans": 0, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "価格で選ばせる炭素税から、禁止や上限で行動を縛る規制へ移った本文の説明に対応する。"},
+    {"passage": "20261215_wip_macron_carbon_price", "q": 3, "type": "Scenario", "stem": "Scenario: 負担を見えにくくした環境政策で起こりうることは何か", "ans": 2, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "見える税を避けても住宅や工場の費用へ負担が移るという本文の含意を適用できる。"},
+    {"passage": "20261215_canary_virtual_power_plants", "q": 1, "type": "Take-away", "stem": "Take-away: 新法が仮想発電所に求めた変化は何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "送電網運営者が電池や充電器などの市場を開くという本文の明示情報で正解が決まる。"},
+    {"passage": "20261215_canary_virtual_power_plants", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 仮想発電所が束ねるものはどれか", "ans": 0, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "家庭や企業が持つ電池や充電器などを束ねるという本文の定義から一意に答えられる。"},
+    {"passage": "20261215_canary_virtual_power_plants", "q": 3, "type": "Scenario", "stem": "Scenario: 機器があるのに市場へ参加できない理由は何か", "ans": 2, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "州や送電網ごとに参加条件と報酬が違うため、機器があっても市場へ入れないと適用できる。"}
   ],
   "rubric": {"readable": "一読で意味が取れるか", "unique": "正解が一つに決まるか", "concrete": "選択肢が具体的で本文に根拠があるか", "pass": "全項目3以上かつ平均4以上"}
 }
