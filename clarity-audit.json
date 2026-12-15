@@ -1,18 +1,89 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "status": "pass",
-  "checked_at": "2026-12-14T18:20:00+09:00",
+  "checked_at": "2026-12-15T18:13:33+09:00",
   "auditor": "Codex（本文だけで翌日分ビッグイシュー6問を自力解答）",
   "avgScore": 5,
   "total": 6,
   "rewritten": 0,
   "items": [
-    {"passage": "20261215_wip_macron_carbon_price", "q": 1, "type": "Take-away", "stem": "Take-away: フランスの炭素税政策が途中で変わった理由は何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "増税後の抗議と72%の賛成を根拠に、政府が追加引き上げを凍結したと一意に読める。"},
-    {"passage": "20261215_wip_macron_carbon_price", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 税から規制へ移った政策の特徴はどれか", "ans": 0, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "価格で選ばせる炭素税から、禁止や上限で行動を縛る規制へ移った本文の説明に対応する。"},
-    {"passage": "20261215_wip_macron_carbon_price", "q": 3, "type": "Scenario", "stem": "Scenario: 負担を見えにくくした環境政策で起こりうることは何か", "ans": 2, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "見える税を避けても住宅や工場の費用へ負担が移るという本文の含意を適用できる。"},
-    {"passage": "20261215_canary_virtual_power_plants", "q": 1, "type": "Take-away", "stem": "Take-away: 新法が仮想発電所に求めた変化は何か", "ans": 1, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "送電網運営者が電池や充電器などの市場を開くという本文の明示情報で正解が決まる。"},
-    {"passage": "20261215_canary_virtual_power_plants", "q": 2, "type": "Strong evidence", "stem": "Strong evidence: 仮想発電所が束ねるものはどれか", "ans": 0, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "家庭や企業が持つ電池や充電器などを束ねるという本文の定義から一意に答えられる。"},
-    {"passage": "20261215_canary_virtual_power_plants", "q": 3, "type": "Scenario", "stem": "Scenario: 機器があるのに市場へ参加できない理由は何か", "ans": 2, "readable": 5, "unique": 5, "concrete": 5, "score": 5, "note": "州や送電網ごとに参加条件と報酬が違うため、機器があっても市場へ入れないと適用できる。"}
+    {
+      "passage": "20261216_wip_alberta_rats",
+      "q": 1,
+      "type": "Take-away",
+      "stem": "Take-away: アルバータ州の対策が続く理由は何か",
+      "ans": 1,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "侵入を完全には止められないが、繁殖集団ができる前に見つけて対処する仕組みだと本文から一意に読める。"
+    },
+    {
+      "passage": "20261216_wip_alberta_rats",
+      "q": 2,
+      "type": "Strong evidence",
+      "stem": "Strong evidence: 2025年の目撃情報で本物のネズミは何件だったか",
+      "ans": 0,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "875件の通報のうち本物は47件という本文の数字をそのまま確認でき、選択肢も重ならない。"
+    },
+    {
+      "passage": "20261216_wip_alberta_rats",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: 被害が少ない地域でも対策費を残す意味は何か",
+      "ans": 0,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "侵入は続くため、被害が見えない時期にも定着前の監視が必要という含意を一意に適用できる。"
+    },
+    {
+      "passage": "20261216_cp_building_codes",
+      "q": 1,
+      "type": "Take-away",
+      "stem": "Take-away: 建築基準の費用を考えるときに必要な視点は何か",
+      "ans": 0,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "費用だけでなく安全や省エネの効果も含めて条項ごとに比べるという本文の結論に対応する。"
+    },
+    {
+      "passage": "20261216_cp_building_codes",
+      "q": 2,
+      "type": "Strong evidence",
+      "stem": "Strong evidence: 2006年以降の基準変更で増えた新築費用は約いくらか",
+      "ans": 1,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "約4万ドルという本文の明示数字を確認する設問で、他の選択肢との差も明確である。"
+    },
+    {
+      "passage": "20261216_cp_building_codes",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: 基準全体ではなく条項ごとに見る理由は何か",
+      "ans": 0,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "費用増が少数の条項へ集中するため、全体平均では差が隠れるという本文の構造を適用できる。"
+    }
   ],
-  "rubric": {"readable": "一読で意味が取れるか", "unique": "正解が一つに決まるか", "concrete": "選択肢が具体的で本文に根拠があるか", "pass": "全項目3以上かつ平均4以上"}
+  "rubric": {
+    "readable": "一読で意味が取れるか",
+    "unique": "正解が一つに決まるか",
+    "concrete": "選択肢が具体的で本文に根拠があるか",
+    "pass": "全項目3以上かつ平均4以上"
+  }
 }
