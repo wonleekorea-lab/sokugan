@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "status": "pass",
-  "checked_at": "2026-12-15T18:13:33+09:00",
-  "auditor": "Codex（本文だけで翌日分ビッグイシュー6問を自力解答）",
+  "checked_at": "2026-12-16T18:30:00+09:00",
+  "auditor": "Codex（本文だけで2026-12-17のビッグイシュー6問を自力解答）",
   "avgScore": 5,
   "total": 6,
   "rewritten": 0,
   "items": [
     {
-      "passage": "20261216_wip_alberta_rats",
+      "passage": "20261217_wip_japan_railways",
       "q": 1,
       "type": "Take-away",
-      "stem": "Take-away: アルバータ州の対策が続く理由は何か",
+      "stem": "Take-away: 日本の私鉄が運賃以外の事業を持つ理由は何か",
       "ans": 1,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "侵入を完全には止められないが、繁殖集団ができる前に見つけて対処する仕組みだと本文から一意に読める。"
+      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
     },
     {
-      "passage": "20261216_wip_alberta_rats",
+      "passage": "20261217_wip_japan_railways",
       "q": 2,
       "type": "Strong evidence",
-      "stem": "Strong evidence: 2025年の目撃情報で本物のネズミは何件だったか",
+      "stem": "Strong evidence: 日本の旅客キロに占める鉄道の割合はどれか",
       "ans": 0,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "875件の通報のうち本物は47件という本文の数字をそのまま確認でき、選択肢も重ならない。"
+      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
     },
     {
-      "passage": "20261216_wip_alberta_rats",
+      "passage": "20261217_wip_japan_railways",
       "q": 3,
       "type": "Scenario",
-      "stem": "Scenario: 被害が少ない地域でも対策費を残す意味は何か",
-      "ans": 0,
+      "stem": "Scenario: 駅の周りに住宅や病院を持つ会社の強みは何か",
+      "ans": 2,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "侵入は続くため、被害が見えない時期にも定着前の監視が必要という含意を一意に適用できる。"
+      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
     },
     {
-      "passage": "20261216_cp_building_codes",
+      "passage": "20261217_volts_energy_information",
       "q": 1,
       "type": "Take-away",
-      "stem": "Take-away: 建築基準の費用を考えるときに必要な視点は何か",
+      "stem": "Take-away: 情報革命と電化が一つの話になる理由は何か",
       "ans": 0,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "費用だけでなく安全や省エネの効果も含めて条項ごとに比べるという本文の結論に対応する。"
+      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
     },
     {
-      "passage": "20261216_cp_building_codes",
+      "passage": "20261217_volts_energy_information",
       "q": 2,
       "type": "Strong evidence",
-      "stem": "Strong evidence: 2006年以降の基準変更で増えた新築費用は約いくらか",
+      "stem": "Strong evidence: 自動運転車に電気モーターが向く理由は何か",
+      "ans": 2,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
+    },
+    {
+      "passage": "20261217_volts_energy_information",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: 銅の不足が続くときに起きうることは何か",
       "ans": 1,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "約4万ドルという本文の明示数字を確認する設問で、他の選択肢との差も明確である。"
-    },
-    {
-      "passage": "20261216_cp_building_codes",
-      "q": 3,
-      "type": "Scenario",
-      "stem": "Scenario: 基準全体ではなく条項ごとに見る理由は何か",
-      "ans": 0,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "費用増が少数の条項へ集中するため、全体平均では差が隠れるという本文の構造を適用できる。"
+      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
     }
   ],
   "rubric": {
