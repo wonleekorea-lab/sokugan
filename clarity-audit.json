@@ -1,89 +1,89 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-19",
   "status": "pass",
-  "checked_at": "2026-12-16T18:30:00+09:00",
-  "auditor": "Codex（本文だけで2026-12-17のビッグイシュー6問を自力解答）",
+  "checked_at": "2026-12-18T18:25:00+09:00",
+  "auditor": "Codex（本文だけで2026-12-19のビッグイシュー6問を自力解答）",
   "avgScore": 5,
   "total": 6,
   "rewritten": 0,
   "items": [
     {
-      "passage": "20261217_wip_japan_railways",
+      "passage": "20261219_wip_hong_kong_land_rights",
       "q": 1,
       "type": "Take-away",
-      "stem": "Take-away: 日本の私鉄が運賃以外の事業を持つ理由は何か",
-      "ans": 1,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
-    },
-    {
-      "passage": "20261217_wip_japan_railways",
-      "q": 2,
-      "type": "Strong evidence",
-      "stem": "Strong evidence: 日本の旅客キロに占める鉄道の割合はどれか",
-      "ans": 0,
-      "readable": 5,
-      "unique": 5,
-      "concrete": 5,
-      "score": 5,
-      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
-    },
-    {
-      "passage": "20261217_wip_japan_railways",
-      "q": 3,
-      "type": "Scenario",
-      "stem": "Scenario: 駅の周りに住宅や病院を持つ会社の強みは何か",
+      "stem": "Take-away: 香港の住宅難を土地不足だけで説明できない理由は何か",
       "ans": 2,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
+      "note": "約90平方キロの未利用地があるという本文の具体的な事実から、正解を一つに決められる。"
     },
     {
-      "passage": "20261217_volts_energy_information",
-      "q": 1,
-      "type": "Take-away",
-      "stem": "Take-away: 情報革命と電化が一つの話になる理由は何か",
+      "passage": "20261219_wip_hong_kong_land_rights",
+      "q": 2,
+      "type": "Strong evidence",
+      "stem": "Strong evidence: 実際に耕されていた農地の広さはどれか",
       "ans": 0,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
+      "note": "49平方キロの農地のうち7平方キロだけが耕されていたという明示情報で解ける。"
     },
     {
-      "passage": "20261217_volts_energy_information",
-      "q": 2,
-      "type": "Strong evidence",
-      "stem": "Strong evidence: 自動運転車に電気モーターが向く理由は何か",
-      "ans": 2,
+      "passage": "20261219_wip_hong_kong_land_rights",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: 記事が土地オプション案に期待する効果は何か",
+      "ans": 0,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
+      "note": "開発利益を住民に配り、反対者を受益者に変える案が本文に明示されている。"
     },
     {
-      "passage": "20261217_volts_energy_information",
-      "q": 3,
-      "type": "Scenario",
-      "stem": "Scenario: 銅の不足が続くときに起きうることは何か",
+      "passage": "20261219_volts_boise_geothermal",
+      "q": 1,
+      "type": "Take-away",
+      "stem": "Take-away: ボイシーの地熱拡張が示す自治体の強みは何か",
       "ans": 1,
       "readable": 5,
       "unique": 5,
       "concrete": 5,
       "score": 5,
-      "note": "本文の具体的な根拠だけで正解を一つに決められ、選択肢も重ならない。"
+      "note": "既存設備と市有地、資金、水利権などを組み合わせたという本文の中心を一意に読める。"
+    },
+    {
+      "passage": "20261219_volts_boise_geothermal",
+      "q": 2,
+      "type": "Strong evidence",
+      "stem": "Strong evidence: 地熱暖房システムが始まった年はどれか",
+      "ans": 1,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "1983年から続くシステムという本文の数字をそのまま根拠にして解ける。"
+    },
+    {
+      "passage": "20261219_volts_boise_geothermal",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: 集合住宅へ地熱を広げる時に必要な追加の仕事は何か",
+      "ans": 2,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "熱の計量と請求が必要という本文の明示情報で、他の選択肢と混同せずに決められる。"
     }
   ],
   "rubric": {
-    "readable": "一読で意味が取れるか",
-    "unique": "正解が一つに決まるか",
-    "concrete": "選択肢が具体的で本文に根拠があるか",
-    "pass": "全項目3以上かつ平均4以上"
+    "readable": "一読で分かる",
+    "unique": "論理が一意",
+    "concrete": "選択肢が具体的で本文に忠実",
+    "pass_rule": "全問3以上かつ平均4以上"
   }
 }
