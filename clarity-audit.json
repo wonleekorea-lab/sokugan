@@ -1,18 +1,89 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "status": "pass",
-  "checked_at": "2026-12-23T18:45:00+09:00",
-  "auditor": "Codex（本文だけで2026-12-24のビッグイシュー6問を自力解答）",
+  "checked_at": "2026-12-24T18:15:46+09:00",
+  "auditor": "Codex（本文だけで2026-12-25のビッグイシュー6問を自力解答）",
   "avgScore": 5,
   "total": 6,
   "rewritten": 0,
   "items": [
-    {"passage":"20261224_cp_fervo_geothermal_financing","q":1,"type":"Take-away","stem":"Take-away: Fervoの地熱拡張で先に動いたものは何か","ans":0,"readable":5,"unique":5,"concrete":5,"score":5,"note":"条件付き融資が先に示され、発電所の完成や運転はこれからだという本文から一意に解ける。"},
-    {"passage":"20261224_cp_fervo_geothermal_financing","q":2,"type":"Strong evidence","stem":"Strong evidence: ケープ・ステーションの拡張計画は何MWか","ans":2,"readable":5,"unique":5,"concrete":5,"score":5,"note":"建設中の400MWと将来の600MWを合計した1GWという本文の数字から答えられる。"},
-    {"passage":"20261224_cp_fervo_geothermal_financing","q":3,"type":"Scenario","stem":"Scenario: 新技術の拡張計画で本文に合う進め方はどれか","ans":1,"readable":5,"unique":5,"concrete":5,"score":5,"note":"段階を分け、次の投資を判断するという本文の含意を具体的な計画へ応用できる。"},
-    {"passage":"20261224_commoncog_ignore_demand","q":1,"type":"Take-away","stem":"Take-away: ハリソンが立て直しで重視したものは何か","ans":0,"readable":5,"unique":5,"concrete":5,"score":5,"note":"顧客の要望より列車を正確に走らせる運用を重視したという本文から一意に解ける。"},
-    {"passage":"20261224_commoncog_ignore_demand","q":2,"type":"Strong evidence","stem":"Strong evidence: 鉄道の安定運行が生んだものはどれか","ans":2,"readable":5,"unique":5,"concrete":5,"score":5,"note":"切り替えにくい鉄道で安定運行が差別化となり、顧客との交渉力へ変わったという根拠を問う。"},
-    {"passage":"20261224_commoncog_ignore_demand","q":3,"type":"Scenario","stem":"Scenario: 運用改善を成長戦略にできる業界はどれか","ans":1,"readable":5,"unique":5,"concrete":5,"score":5,"note":"需要が消えず自然な成長の余地がない業界という条件を、別の事業へ当てはめる設問である。"}
+    {
+      "passage": "20261225_owid_ethiopia_literacy_gap",
+      "q": 1,
+      "type": "Take-away",
+      "stem": "Take-away: 2022年の15〜24歳の識字率はどれか",
+      "ans": 2,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "本文冒頭の34%から85%という数字で一意に答えられ、他の世代の数字とも混同しない。"
+    },
+    {
+      "passage": "20261225_owid_ethiopia_literacy_gap",
+      "q": 2,
+      "type": "Strong evidence",
+      "stem": "Strong evidence: 若者と高齢者の差を生んだ背景はどれか",
+      "ans": 0,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "学校の普及前に高齢者が大人になったという第2段落の根拠を、そのまま一つに特定できる。"
+    },
+    {
+      "passage": "20261225_owid_ethiopia_literacy_gap",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: 識字率を見る時に本文と合う見方はどれか",
+      "ans": 2,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "若者の平均値だけでなく、送金や薬の表示で高齢者が頼る関係まで見るという含意を応用できる。"
+    },
+    {
+      "passage": "20261225_thediff_credit_cards_complexity",
+      "q": 1,
+      "type": "Take-away",
+      "stem": "Take-away: クレジットカードの複雑さを生む重なりはどれか",
+      "ans": 0,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "支払いと融資が同じカードに重なるという本文の全体論旨を、他の選択肢と明確に分けて答えられる。"
+    },
+    {
+      "passage": "20261225_thediff_credit_cards_complexity",
+      "q": 2,
+      "type": "Strong evidence",
+      "stem": "Strong evidence: 低信用向け残高でのCapital Oneの割合はどれか",
+      "ans": 1,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "本文の30%と全体21.1%、上位4社63.6%を分けて読めば、低信用向けの数字を一意に選べる。"
+    },
+    {
+      "passage": "20261225_thediff_credit_cards_complexity",
+      "q": 3,
+      "type": "Scenario",
+      "stem": "Scenario: カードの制度変更を考える時に本文と合う見方はどれか",
+      "ans": 2,
+      "readable": 5,
+      "unique": 5,
+      "concrete": 5,
+      "score": 5,
+      "note": "決済、金利、手数料が重なるため影響が別の利用者や収益へ移るという構造を、制度変更に適用できる。"
+    }
   ],
-  "rubric": {"readable":"一読で分かる","unique":"論理が一意","concrete":"選択肢が具体的で本文に忠実","pass_rule":"全問3以上かつ平均4以上"}
+  "rubric": {
+    "readable": "一読で分かる",
+    "unique": "論理が一意",
+    "concrete": "選択肢が具体的で本文に忠実",
+    "pass_rule": "全問3以上かつ平均4以上"
+  }
 }
